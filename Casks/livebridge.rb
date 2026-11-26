@@ -1,6 +1,6 @@
 cask "livebridge" do
-  version "0.6.2"
-  sha256 "264354d7b84c2ecdcf6001d3d13f31ff7aca90d52d4074cd51b33ef0baae195a"
+  version "0.6.3"
+  sha256 "1786397343f5aca6417114d4d2bdd20ee5fb24e2436ce922c91d687089dfcfc7"
 
   url "https://github.com/getLiveBridge/LiveBridge/releases/download/v#{version}/LiveBridge.dmg"
   name "LiveBridge"
